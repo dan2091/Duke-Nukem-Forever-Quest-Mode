@@ -1,0 +1,2 @@
+82cb207b64306e803f9324bba6f035463d5d2be86fd4f8c390fac93a5452aef5  DNF_QuestMode_1.0.zip
+b9db618c5c5bf97dc743c3e4e5303dae861ecfaa17bc415e8635bd4b4e1e63df  DNF_QuestMode_Setup.exe
