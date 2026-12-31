@@ -6,6 +6,8 @@
 
 Quest Mode turns the 2011 Duke Nukem Forever into a slower, more explorable adventure. It is built on top of DNF Enhanced 1.5.4 by vini1264 (included, with permission), but speed, ego and damage keep the 2011 game's values.
 
+![Duke in third person, with the weapon wheel open](images/moon.jpg)
+
 ## Third person
 - You can choose to play the whole campaign in third person (V), vehicles included. Over-the-shoulder camera, X swaps shoulder. A few scripted scenes, finishing moves and vents switch to first person by themselves.
 - Two styles: Classic (Duke turns with the camera) or Modern (Duke moves freely from it).
