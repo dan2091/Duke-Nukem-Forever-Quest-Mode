@@ -1,4 +1,4 @@
-# Duke Nukem Forever: Quest Mode 1.2.3
+# Duke Nukem Forever: Quest Mode 1.2.3.1
 
 **Take what you need, and be on your way.**
 
@@ -50,7 +50,7 @@ You need the Steam version of Duke Nukem Forever (2011) and about 2.5 GB of free
 There are two downloads with the same mod. **Pick only one:**
 
 - **`DNF_QuestMode_Setup.exe`**: run it and it finds your game folder. Then start the game from Steam as usual and choose Quest Mode in the launcher.
-- **`DNF_QuestMode_1.2.3.zip`**: the same without the setup program: it is installed by scripts you can read. Extract the whole zip, open `Install.bat` and answer Y. Then start the game from Steam as usual and choose Quest Mode in the launcher.
+- **`DNF_QuestMode_1.2.3.1.zip`**: the same without the setup program: it is installed by scripts you can read. Extract the whole zip, open `Install.bat` and answer Y. Then start the game from Steam as usual and choose Quest Mode in the launcher.
 
 Everything goes in its own `QuestMode` folder with its own saves. To remove the mod, run `Uninstall.exe` (or `Uninstall.bat` if you used the zip) in that folder.
 
